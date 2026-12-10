@@ -103,7 +103,7 @@ The verdict followed VirusTotal. The other two cards did not disagree loudly, bu
 
 ## About
 
-Built by Sebastian Perez, a certified SOC analyst (CompTIA Security+, CySA+). The application source is in https://github.com/Thewzrdz/fortifisecure-lite. This repository holds the user guide and demo.
+Built by Sebastian Perez, a SOC analyst who holds CompTIA Security+ and CySA+. The application source is in https://github.com/Thewzrdz/fortifisecure-lite. This repository holds the user guide and demo.
 
 Documentation and media in this repository are copyright Sebastian Perez.
 
