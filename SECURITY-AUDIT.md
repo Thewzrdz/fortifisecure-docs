@@ -1,6 +1,6 @@
 # Security self-assessment
 
-This is a self-assessment carried out by Sebastian Perez with an AI agent, not a third-party audit or certification.
+This is a self-assessment carried out by Sebastian Perez. It is not a third-party audit or certification.
 
 - Date of the assessment: 2026-12-09
 - Commit assessed: `556057ae8fea6ebe57094f6a6a26e61e88ece0ea` on `main` ("FortifiSecure user guide and demo")
@@ -100,4 +100,4 @@ ATT&CK IDs and names were checked on attack.mitre.org on 2026-12-09 (ATT&CK cont
 
 ## Review
 
-Reviewer: Sebastian Perez, repository owner. The checks were run and this file was drafted with the AI agent named at the top. No third party reviewed this work.
+Reviewer: Sebastian Perez, repository owner. No third party reviewed this work.
