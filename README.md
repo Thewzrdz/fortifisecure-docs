@@ -10,7 +10,7 @@ Free threat intelligence triage in one paste. No account. https://fortifisecure.
 
 FortifiSecure is a free web console for quick threat intelligence checks. You paste one indicator. It asks three outside services about it and shows one combined result. There is no account and no sign-in. It lives at https://fortifisecure.com.
 
-The three services are VirusTotal, urlscan and AbuseIPDB. The console was built by Sebastian Perez, a certified SOC analyst.
+The three services are VirusTotal, urlscan and AbuseIPDB. The console was built by Sebastian Perez, a SOC analyst.
 
 ## How to read it
 
