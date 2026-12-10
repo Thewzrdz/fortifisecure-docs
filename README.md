@@ -12,6 +12,22 @@ FortifiSecure is a free web console for quick threat intelligence checks. You pa
 
 The three services are VirusTotal, urlscan and AbuseIPDB. The console was built by Sebastian Perez, a certified SOC analyst.
 
+## How to read it
+
+Read this page on GitHub, watch the demo above, or open the 3-page PDF guide. To keep a local copy:
+
+    git clone https://github.com/Thewzrdz/fortifisecure-docs.git
+    cd fortifisecure-docs
+
+Then open `README.md`, `docs/FortifiSecure-guide.pdf` or `media/fortifisecure-demo.mp4` in any viewer. The application source is in https://github.com/Thewzrdz/fortifisecure-lite.
+
+## Not built yet
+
+- No accounts, and no scan history shared between devices.
+- One target per lookup. No bulk lookup and no file upload: files are checked by hash.
+
+The security self-assessment of this repository is in [SECURITY-AUDIT.md](SECURITY-AUDIT.md).
+
 ## What you can paste
 
 - An IP address (the console labels IPv4 input)
@@ -87,7 +103,7 @@ The verdict followed VirusTotal. The other two cards did not disagree loudly, bu
 
 ## About
 
-Built by Sebastian Perez, a certified SOC analyst (CompTIA Security+, CySA+). The application source is private. This repository holds the user guide and demo.
+Built by Sebastian Perez, a certified SOC analyst (CompTIA Security+, CySA+). The application source is in https://github.com/Thewzrdz/fortifisecure-lite. This repository holds the user guide and demo.
 
 Documentation and media in this repository are copyright Sebastian Perez.
 
